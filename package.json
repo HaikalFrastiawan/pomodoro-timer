@@ -1,0 +1,26 @@
+{
+  "name": "podomoro-timer",
+  "version": "1.0.0",
+  "description": "pomodoro-timer-codepolitan",
+  "keywords": [
+    "pomodoro"
+  ],
+  "homepage": "https://github.com/HaikalFrastiawan/pomodoro-timer#readme",
+  "bugs": {
+    "url": "https://github.com/HaikalFrastiawan/pomodoro-timer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HaikalFrastiawan/pomodoro-timer.git"
+  },
+  "license": "ISC",
+  "author": "HaikalFrastiawan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node-notifier": "^10.0.1"
+  }
+}
